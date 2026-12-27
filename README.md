@@ -89,6 +89,12 @@ El canal recibe texto plano acotado: sin adjuntos, sin objetos anidados, sin el 
 
 ![Notificación en Slack](evidencias/06-mensaje-slack-ops.png)
 
+### Si el agente falla
+
+Si el modelo no devuelve un JSON válido, el workflow no se corta: usa una respuesta genérica con categoría `OTRO` y agrega un aviso `[REVISAR: ...]` en Slack y en el borrador para que un humano clasifique el ticket.
+
+> Las capturas son de corridas de prueba distintas y anteriores a ese aviso. Las de Gmail y Slack muestran la respuesta de respaldo (`OTRO`); la de Airtable, una clasificación correcta (`RECLAMO_ENVIO`).
+
 ---
 
 ## Memoria persistente
